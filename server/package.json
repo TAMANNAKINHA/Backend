@@ -1,0 +1,22 @@
+{
+  "name": "routewise-server",
+  "version": "1.0.0",
+  "description": "Thin backend for RouteWise — holds Gemini + Twilio secrets, never exposed to the client.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "body-parser": "^2.3.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "twilio": "^5.13.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
